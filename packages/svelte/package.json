@@ -51,16 +51,16 @@
 	},
 	"devDependencies": {
 		"@anti049/lunar-ui": "workspace:*",
-		"@sveltejs/kit": "^3.1.0",
-		"@sveltejs/package": "^3.0.1",
-		"@sveltejs/vite-plugin-svelte": "^7.3.1",
+		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/package": "^3.0.3",
+		"@sveltejs/vite-plugin-svelte": "^7.3.2",
 		"@tailwindcss/vite": "^4.3.3",
 		"publint": "^0.3.24",
-		"svelte": "^5.57.3",
+		"svelte": "^5.59.2",
 		"svelte-check": "^4.7.7",
 		"tailwindcss": "^4.3.3",
-		"typescript": "~6.0.3",
-		"vite": "^8.3.5"
+		"typescript": "~7.0.2",
+		"vite": "^8.4.0"
 	},
 	"publishConfig": {
 		"access": "public",
